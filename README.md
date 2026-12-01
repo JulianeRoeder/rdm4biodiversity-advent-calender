@@ -33,7 +33,7 @@ Responsible author(s):
 
 Cite as: Juliane Röder (2026) 24 Days of Research Data Management for Biodiversity Data. Self-paced online course. LINK
 
-This course is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). 
+This course is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode). 
 
 If you have any questions about this resource, please contact the NFDI4Biodiversity Training Team [training@nfdi4biodiversity.org](mailto:training@nfdi4biodiversity.org?subject=24%20days%20RDM%20for%20biodiversity%20data)
 
