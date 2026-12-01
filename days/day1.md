@@ -8,7 +8,7 @@ What is this lesson about?
 
 ## Research Data Management for Biodiversity Data
 
-**Research Data Management (RDM)** is a critical framework for ensuring that biodiversity data—ranging from DNA sequences to species observations—are properly organized, preserved, and shared.
+**Research Data Management (RDM)** is a critical framework for ensuring that biodiversity data—ranging from DNA sequences to species observations to ecosystem properties—are properly organized, preserved, and shared.
 
 Biodiversity data is inherently diverse, spanning multiple **formats** (images, sounds, sensor data), **sources** (field observations, lab experiments), **spatial** (from single specimen to remote-sensing data) and **temporal scales** (from fossil records to real-time monitoring). 
 
