@@ -1,4 +1,4 @@
-# **1. Introduction to Research Data Management (RDM)**
+# 1. Introduction to Research Data Management (RDM)
 
 What is this lesson about?
 
@@ -8,15 +8,15 @@ What is this lesson about?
 
 ## Research Data Management for Biodiversity Data
 
-Research Data Management (RDM) is a critical framework for ensuring that biodiversity data—ranging from DNA sequences to species observations—are properly organized, preserved, and shared.
+**Research Data Management (RDM)** is a critical framework for ensuring that biodiversity data—ranging from DNA sequences to species observations—are properly organized, preserved, and shared.
 
-Biodiversity data is inherently diverse, spanning multiple formats (images, sounds, sensor data), sources (field observations, lab experiments), and temporal scales (from fossil records to real-time monitoring). 
+Biodiversity data is inherently diverse, spanning multiple **formats** (images, sounds, sensor data), **sources** (field observations, lab experiments), **spatial** (from single specimen to remote-sensing data) and **temporal scales** (from fossil records to real-time monitoring). 
 
-This heterogeneity creates significant challenges for data integration, analysis, and long-term usability. Without effective RDM, valuable data risks being lost, misinterpreted, or underutilized.
+This heterogeneity creates significant challenges for **data integration, analysis, and long-term usability**. Without effective RDM, valuable data risks being lost, misinterpreted, or underutilized.
 
-The German National Research Data Infrastructure (NFDI) and its consortium NFDI4Biodiversity were established to address these challenges by developing tools, standards, and best practices tailored to biodiversity research. 
+The **German National Research Data Infrastructure (NFDI)** and its consortium **NFDI4Biodiversity** were established to address these challenges by developing tools, standards, and best practices tailored to biodiversity research. 
 
-RDM ensures that data remains Findable, Accessible, Interoperable, and Reusable (FAIR), enabling researchers to build on previous work, replicate results, and contribute to global conservation efforts. It also supports ethical data use, particularly concerning Indigenous knowledge and sensitive species data. By implementing RDM from the outset of a project, researchers can avoid data loss, reduce duplication of effort, and enhance the impact of their work.
+RDM ensures that data remains **Findable, Accessible, Interoperable, and Reusable (FAIR)**, enabling researchers to build on previous work, replicate results, and contribute to global conservation efforts. It also supports ethical data use, particularly concerning Indigenous knowledge and sensitive species data. By implementing RDM from the outset of a project, researchers can **avoid data loss, reduce duplication of effort, and enhance the impact of their work.**
 
 ## What is your biological community?
 
