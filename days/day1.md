@@ -115,7 +115,7 @@ Visit the [NFDI4BIOIMAGE website](https://nfdi4bioimage.de/) to learn more about
 try {
   let task = @input(`tasks`)
 
-  if(task[4]) {
+  if(task[5]) {
     send.liascript(`## Archeology and Paleontology
 
 Very good! NFDI4Objects provides tools, services, support and training for research data management for material objects, including acheological and paleontological objects.
