@@ -18,7 +18,7 @@ It is based on: Fischer, M., Röder, J., Signer, J., Tschink, D., Weibulat, T., 
 
 ## Days
 
-* [Day 1 - Introduction to Research Data Management for Biodiveristy Data](https://liascript.github.io/course/?https://raw.githubusercontent.com/JulianeRoeder/rdm4biodiversity-advent-calender/main/days/day1.md)
+* [Day 1 - Introduction to Research Data Management for Biodiversity Data](https://liascript.github.io/course/?https://raw.githubusercontent.com/JulianeRoeder/rdm4biodiversity-advent-calender/main/days/day1.md)
 * ...
 
 ## Authors and contributors
