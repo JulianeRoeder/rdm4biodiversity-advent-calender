@@ -1,6 +1,6 @@
 # 4. The Data Life Cycle
 
-What is this lession about?
+What is this lesson about?
 
 - Identify the key phases of the data life cycle: planning, collecting, processing, analyzing, preserving, sharing, reusing
 - Understand how FAIR principles apply at each stage
